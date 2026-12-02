@@ -1,4 +1,4 @@
-# ContaCadastro API
+# API REST - Autenticação e Gerenciamento
 
 API REST de autenticação e gerenciamento de usuários construída com NestJS, Prisma ORM e MySQL.
 
